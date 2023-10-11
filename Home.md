@@ -3,7 +3,7 @@
 ### 브랜치 전략
 
 ## 기술
-### 설계
+### [설계](https://github.com/Team-TravelGenie/TripChat/wiki/%EC%84%A4%EA%B3%84)
 - [MVVM-C + CleanArchitecture](https://github.com/Team-TravelGenie/TripChat/wiki/MVVM%E2%80%90C-with-Clean-Architecture)
 
 ### [트러블슈팅](https://github.com/Team-TravelGenie/TripChat/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
