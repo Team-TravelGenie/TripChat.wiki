@@ -1,4 +1,4 @@
-![](https://hackmd.io/_uploads/SkNiTbEba.png)
+<!-- 아키텍처 이미지 삽입 -->
 
 ### 고민한 점
 기존에는 GoogleCustomSearchAPI만을 사용해 이미지를 가져왔으나, 추가로 TripAdvisorAPI도 사용하게 되었습니다 (두 개의 API 모두 사용). 이 과정에서 `사진을 가져오는 기능`을 두 가지 API를 사용해 구현하게 되었기 때문에 Repository, Use Case, View Model을 어떻게 디자인해야 할 지에 대해 고민하게 되었고, 각각의 역할에 대해 토의하여 다음과 같이 정의했습니다.
