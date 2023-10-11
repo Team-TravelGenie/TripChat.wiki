@@ -6,4 +6,5 @@
 
 ### 기술
 - 설계
+  - [MVVM-C + Clean Architecture](https://github.com/Team-TravelGenie/TripChat/wiki/MVVM%E2%80%90C-with-Clean-Architecture)
 - 트러블 슈팅
