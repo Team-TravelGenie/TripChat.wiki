@@ -1,11 +1,9 @@
 ### 그라운드 룰
-컨벤션 </br>
-
-브랜치 전략
+- [컨벤션](https://github.com/Team-TravelGenie/TripChat/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
+- 브랜치 전략
 
 ---
 
 ### 기술
-설계 </br>
-
-트러블 슈팅
+- 설계
+- 트러블 슈팅
