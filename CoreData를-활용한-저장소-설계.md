@@ -54,22 +54,3 @@ func delete(object: NSManagedObject) throws {
 }
 ```
 매개변수로 주어진 `NSManagedObject` 객체를 코어데이터에서 삭제합니다. 매개변수로 받는 `NSManagedObject`는 `delete`를 호출한 코드에서 `fetch`를 통해 가져온 객체입니다.
-
-## 검색 기능 구현
-검색창에 입력한 문자열을 포함하는 태그, 추천 여행지를 가진 채팅 기록을 검색 결과로 제공합니다.
-
-<img width="600" alt="image" src="https://github.com/Team-TravelGenie/TripChat/assets/98260324/e88cafc5-8c33-465c-a55e-ba3a7171f2bf">
-
-### Entity 간 관계 설정
-`ChatEntity`는 `TagEntity`, `RecommendationEntity`와 N:N 관계를 갖습니다.
-  - 하나의 채팅 기록은 여러 개의 태그와 추천 여행지를 포함할 수 있기 때문입니다.
-  - 1개 이상의 채팅 기록에서 동일한 태그나 추천 여행지가 등장할 수 있기 때문입니다.
-
-<img width="700" alt="image" src="https://github.com/Team-TravelGenie/TripChat/assets/98260324/3ffabecf-4c40-41e1-947f-45fbefcbcf66">
-
-### 검색 로직
-사용자가 입력한 문자열을 포함하는 `TagEntity`들과 `RecommendationEntity`들을 가져온 후, 각각이 갖는 `ChatEntity`들을 반환합니다.
-  - `TagEntity` 중 `value` 값에 사용자가 입력한 문자열을 포함하는 `TagEntity`들을 가져옵니다.
-  - `RecommendationEntity` 중 `country`, `spotKorean`, `spotEnglish` 중 어느 하나라도 사용자가 입력한 문자열을 포함한다면 그 `RecommendationEntity`들을 가져옵니다.
-    - `NSCompoundPredicate`을 사용해서 여러 개의 조건을 `or`로 묶어 구현하였습니다.
-  - 가져온 `TagEntity`와 `RecommendationEntity`가 갖는 `[ChatEntity]`를 반환합니다.
