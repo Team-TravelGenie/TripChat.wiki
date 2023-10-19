@@ -1,9 +1,6 @@
 ## [Home](https://github.com/Team-TravelGenie/TripChat/wiki)
 
 ## 그라운드 룰
-### [컨벤션](https://github.com/Team-TravelGenie/TripChat/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
-
-### 브랜치 전략
 
 ## 기술
 ### [설계](https://github.com/Team-TravelGenie/TripChat/wiki/%EC%84%A4%EA%B3%84)
