@@ -5,6 +5,9 @@
 ## 기술
 ### [설계](https://github.com/Team-TravelGenie/TripChat/wiki/%EC%84%A4%EA%B3%84)
 - [MVVM-C + CleanArchitecture](https://github.com/Team-TravelGenie/TripChat/wiki/MVVM%E2%80%90C-with-Clean-Architecture)
+- [MessageKit 라이브러리를 선택한 이유](https://github.com/Team-TravelGenie/TripChat/wiki/MessageKit-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
+- [Chat UI의 구조](https://github.com/Team-TravelGenie/TripChat/wiki/Chat-UI%EC%9D%98-%EA%B5%AC%EC%A1%B0)
+- [채팅하기 기능](https://github.com/Team-TravelGenie/TripChat/wiki/%EC%B1%84%ED%8C%85%ED%95%98%EA%B8%B0-%EA%B8%B0%EB%8A%A5)
 - [CoreData를 활용한 채팅 기록 저장](https://github.com/Team-TravelGenie/TripChat/wiki/CoreData%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%B1%84%ED%8C%85-%EA%B8%B0%EB%A1%9D-%EC%A0%80%EC%9E%A5)
 
 ### [트러블슈팅](https://github.com/Team-TravelGenie/TripChat/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
